@@ -32,6 +32,18 @@ an interactive dashboard.
 
 ---
 
+## Dashboard Preview
+
+<div align="center">
+
+[![HR Analytics Dashboard](./dashboard-preview.png)](https://njood-hr-analytics.streamlit.app/)
+
+*Click the dashboard preview to explore the live interactive experience.*
+
+</div>
+
+---
+
 ## Project Overview
 
 This HR Analytics project demonstrates how data analysis
