@@ -18,6 +18,16 @@
 
 [View Full Project Notebook](./HR_Analytics.ipynb)
 
+
+### Explore the Interactive Dashboard
+
+[![Live Dashboard](https://img.shields.io/badge/Launch_Interactive_Dashboard-8064A2?style=for-the-badge&logo=streamlit&logoColor=white)](https://njood-hr-analytics.streamlit.app/)
+
+Explore workforce performance, recruitment trends,
+employee satisfaction, and HR insights through
+an interactive dashboard.
+
+
 </div>
 
 ---
