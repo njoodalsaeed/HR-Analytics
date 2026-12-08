@@ -59,6 +59,71 @@ Data Visualization → Business Insights → Recommendations
 | Recruitment Trends | Seasonality, growth, and hiring patterns |
 | Employee Satisfaction | Weighted averages and Simpson's Paradox |
 
+## Visual Analysis
+
+### 01. Data Quality & Cleaning
+
+![Data Cleaning](./data-cleaning.png)
+
+Removing invalid values helps prevent misleading
+statistical results and improves analytical accuracy.
+
+---
+
+### 02. Experience & Performance Correlation
+
+![Correlation Analysis](./correlation.png)
+
+Exploring the relationship between employee experience
+and performance within the synthetic workforce dataset.
+
+---
+
+### 03. Department Performance
+
+![Department Performance](./department-performance.png)
+
+Comparing average performance scores across departments
+supports workforce development and training decisions.
+
+---
+
+### 04. Employee Complaints
+
+![Complaint Rankings](./complaint-rankings.png)
+
+Standardized complaint rates provide a fairer comparison
+between departments of different sizes.
+
+---
+
+### 05. Monthly Recruitment Trends
+
+![Monthly Hiring](./monthly-hiring.png)
+
+Monthly hiring analysis helps identify seasonal patterns
+and supports recruitment planning.
+
+---
+
+### 06. Annual Recruitment Growth
+
+![Annual Hiring](./annual-hiring.png)
+
+Comparing annual and cumulative hiring provides
+different perspectives on recruitment activity.
+
+---
+
+### 07. Employee Satisfaction
+
+![Employee Satisfaction](./employee-satisfaction.png)
+
+Simpson's Paradox demonstrates how overall satisfaction
+can decline despite improvements within departments.
+
+---
+
 ## Key Findings
 
 | Metric | Result |
