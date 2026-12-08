@@ -16,19 +16,20 @@
 
 ### From HR Data to Actionable Business Insights
 
-[View Full Project Notebook](./HR_Analytics.ipynb)
 
 
-### Explore the Interactive Dashboard
+### Project Access & Live Demo
 
-[![Live Dashboard](https://img.shields.io/badge/Launch_Interactive_Dashboard-8064A2?style=for-the-badge&logo=streamlit&logoColor=white)](https://njood-hr-analytics.streamlit.app/)
+[![Analysis Code](https://img.shields.io/badge/View_Analysis_Code-8064A2?style=for-the-badge&logo=jupyter&logoColor=white)](./HR_Analytics.ipynb)
 
-Explore workforce performance, recruitment trends,
-employee satisfaction, and HR insights through
-an interactive dashboard.
+[![Dashboard Code](https://img.shields.io/badge/View_Dashboard_Code-AFA0C8?style=for-the-badge&logo=python&logoColor=white)](./app.py)
+
+[![Live Demo](https://img.shields.io/badge/Launch_Live_Demo-673AB7?style=for-the-badge&logo=streamlit&logoColor=white)](https://njood-hr-analytics.streamlit.app/)
+
+Explore the complete Python analysis, source code,
+visualizations, and interactive dashboard.
 
 
-</div>
 
 ---
 
